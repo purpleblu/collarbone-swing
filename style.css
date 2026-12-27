@@ -128,7 +128,7 @@ tbody tr:hover button{color:var(--cyan)}
 .steps p{padding-right:2em}
 .people{text-align:center}
 .portrait{background:radial-gradient(ellipse at 50% 76%,#23516d,#102944 54%,#0a1b32 80%);border:1px solid var(--line);border-radius:50%;overflow:hidden;width:67%;margin:0 auto 1.75em}
-.portrait svg{width:100%;display:block}
+.portrait svg,.portrait img{width:100%;display:block;aspect-ratio:1;object-fit:cover}
 .people p{margin-top:.5em}
 .contact{grid-template-columns:2fr 3fr;gap:7%;border:none}
 .contact h2{margin-bottom:.5em}
