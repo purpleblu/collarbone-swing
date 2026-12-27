@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270">
+ <defs>
+  <radialGradient id="back"><stop stop-color="#51849f"/><stop offset=".64" stop-color="#194464"/><stop offset="1" stop-color="#091b30"/></radialGradient>
+  <linearGradient id="band" x2=".88" y2=".43"><stop stop-color="#141c26"/><stop offset=".26" stop-color="#24374c"/><stop offset=".46" stop-color="#59758a"/><stop offset=".68" stop-color="#263649"/><stop offset=".87" stop-color="#0c1523"/><stop offset="1" stop-color="#243447"/></linearGradient>
+  <linearGradient id="metal" x2=".3" y2="1"><stop stop-color="#daffff"/><stop offset=".16" stop-color="#8ab2cd"/><stop offset=".4" stop-color="#40526a"/><stop offset=".76" stop-color="#172c43"/><stop offset="1" stop-color="#658ba9"/></linearGradient>
+  <radialGradient id="pad" cx=".3" cy=".32" r=".72"><stop stop-color="#040b15"/><stop offset=".53" stop-color="#091321"/><stop offset=".78" stop-color="#28384a"/><stop offset=".94" stop-color="#0b1320"/><stop offset="1" stop-color="#020911"/></radialGradient>
+  <filter id="shadow" x="-50%" y="-45%" width="200%" height="200%"><feDropShadow dx="10" dy="14" stdDeviation="11" flood-color="#01091b" flood-opacity=".7"/></filter>
+  <pattern id="bars" width="7" height="80" patternUnits="userSpaceOnUse"><path d="M2 0v80" stroke="#6ee9ff" stroke-width="2"/></pattern>
+  <path id="bandShape" d="M-88 43C-126-124 72-153 87-21Q91 2 81 44"/>
+ </defs>
+ <path d="M0 0h480v270H0Z" fill="url(#back)"/>
+ <path fill="url(#bars)" opacity=".65" d="M0 133L35 127 39 115 50 110 56 124 74 88 88 124 102 117 109 128 125 99 149 132H328L353 109 364 128 379 81 385 122 395 100 409 118 416 126 443 115 449 130 480 126V144L440 155 425 143 415 150 402 143 394 169 380 154 375 185 361 141 346 163 323 143H150L130 164 120 147 114 150 99 143 93 159 86 144 80 170 70 185 53 144 40 155 25 144 0 150Z"/>
+ <g transform="translate(244 130) rotate(-19)" filter="url(#shadow)">
+  <g fill="none">
+   <use href="#bandShape" stroke="#0b1321" stroke-width="32"/>
+   <use href="#bandShape" x="1" y="-4" stroke="url(#metal)" stroke-width="26"/>
+   <use href="#bandShape" x="1" y="-3" stroke="url(#band)" stroke-width="23"/>
+  </g>
+  <g transform="translate(-68 48) rotate(-16)">
+   <rect x="-36" y="-46" width="52" height="99" rx="25" fill="url(#metal)"/>
+   <ellipse cy="4" rx="34" ry="55" fill="url(#pad)"/>
+   <ellipse cx="7" cy="3" rx="15" ry="32" fill="#060f1c"/>
+  </g>
+  <g transform="translate(65 55) rotate(26)">
+   <ellipse cx="-21" cy="3" rx="41" ry="58" fill="url(#pad)"/>
+   <ellipse cx="3" rx="44" ry="57" fill="url(#metal)"/>
+   <ellipse cx="7" rx="43" ry="56" fill="url(#band)" stroke="#1c2b39"/>
+   <ellipse cx="10" rx="39" ry="52" stroke="url(#metal)" stroke-width="2" fill="url(#band)"/>
+   <path d="M0 0v3m5-8V8m5-18v23m5-18V8m5-8v3" fill="none" stroke="#95edff" stroke-linecap="round" stroke-width="2.5"/>
+   <circle cy="37" cx="11" r="1.4" fill="#69faff"/>
+  </g>
+ </g>
+</svg>

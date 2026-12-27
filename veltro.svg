@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270">
+ <defs>
+  <linearGradient id="metal"><stop stop-color="#192e40"/><stop offset=".04" stop-color="#64a2cb"/><stop offset=".12" stop-color="#d0f4ff"/><stop offset=".2" stop-color="white"/><stop offset=".39" stop-color="#87adca"/><stop offset=".7" stop-color="#37516a"/><stop offset=".88" stop-color="#152941"/><stop offset=".98" stop-color="#689ab0"/><stop offset="1" stop-color="#bdeeff"/></linearGradient>
+  <linearGradient id="body"><stop stop-color="#113750"/><stop offset=".07" stop-color="#226488"/><stop offset=".16" stop-color="#6098b3"/><stop offset=".3" stop-color="#2b698d"/><stop offset=".55" stop-color="#133c5b"/><stop offset=".89" stop-color="#041427"/><stop offset=".97" stop-color="#183555"/><stop offset="1" stop-color="#485b7a"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#8fedff" stop-opacity=".65"/><stop offset="1" stop-color="#00bdff" stop-opacity="0"/></radialGradient>
+  <pattern id="stripe" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(28)"><path d="M0 0v6" stroke="#74f5ff" stroke-width="2"/></pattern>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".61" numOctaves="3" stitchTiles="stitch"/></filter>
+  <filter id="shadow" x="-80%" y="-40%" width="260%" height="190%"><feDropShadow dx="12" dy="16" stdDeviation="11" flood-color="#00091b" flood-opacity=".63"/></filter>
+ </defs>
+ <ellipse cx="250" cy="135" rx="290" ry="220" fill="url(#glow)"/>
+ <g transform="rotate(-26 240 135)" stroke="#acf3ff" fill="none">
+  <ellipse cx="240" cy="135" rx="320" ry="88" opacity=".5"/>
+  <ellipse cx="240" cy="135" rx="360" ry="98" opacity=".25"/>
+  <ellipse cx="240" cy="135" rx="238" ry="74" opacity=".24" stroke-dasharray="2 6"/>
+ </g>
+ <g transform="translate(248 135) rotate(14)" filter="url(#shadow)">
+  <path d="M-50-112H50l7 15V95l-9 18q-44 6-96 0l-9-18V-97Z" fill="url(#metal)"/>
+  <path d="M-57-92Q-57-100-51-106Q0-104 51-106Q57-100 57-92V92Q57 99 52 104Q0 108-52 104Q-57 100-57 92Z" fill="url(#body)"/>
+  <rect x="-52" y="-115" width="104" height="6" rx="3" fill="url(#metal)" stroke="#cbdeea" stroke-width=".8"/>
+  <path d="M-52-114H52" stroke="#e9fbff"/>
+  <path d="M-57 21 57-38V3L-57 62Z" fill="url(#stripe)" opacity=".5"/>
+  <path d="M-57 32 57-26V12L-57 71Z" fill="url(#body)"/>
+  <path d="M-32-71h18l13 30-9 20zM14-71h20L5-16h-19Z" fill="#5deeff"/>
+  <g fill="#f1fdff" font-family="Arial,sans-serif" text-anchor="middle">
+   <text y="9" font-size="22" font-style="italic" font-weight="900" letter-spacing="-.8">VELTRO</text>
+   <text y="23" font-size="5" letter-spacing="1.7">MINERAL ENERGY</text>
+   <text y="72" font-size="9" font-weight="bold" letter-spacing="3">RUST</text>
+   <text y="89" font-size="5.5" letter-spacing="1">330 ML</text>
+  </g>
+  <path d="M-56-96V95M55-97V96" stroke="#c7fbff" stroke-opacity=".4"/>
+ </g>
+ <path d="M0 270H480V0H0Z" filter="url(#grain)" opacity=".08"/>
+</svg>

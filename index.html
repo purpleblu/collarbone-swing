@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#040e1e">
+  <title>Collarbone Swing — Interplanetary Growth Partners</title>
+  <meta name="description" content="Market entry, growth marketing and local partnerships for Earth consumer brands expanding to six planetary markets.">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="land.js"></script>
+  <script defer src="globe.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></symbol>
+ <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+ <symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+ <symbol id="planet" viewBox="0 0 48 48"><circle cx="24" cy="24" r="15"/><path d="M11 18C-6 32 4 39 29 27S48 7 32 12"/><circle cx="40" cy="36" r="2.7"/></symbol>
+ <symbol id="boxes" viewBox="0 0 48 48"><path d="m24 3 10 5.5v11L44 25v11L34 42l-10-6-10 6-10-6V25l10-5.5v-11zM14 8.5 24 14l10-5.5M24 14v11m-10-5.5L24 25l10-5.5M4 25l10 5.5L24 25l10 5.5L44 25M14 31v11m20-11v11m-10-17v11"/></symbol>
+ <symbol id="growth" viewBox="0 0 48 48"><path d="M7 41v-9m10 9V26m10 15V30m10 11V20M4 24l13-13 9 9L41 5M30 5h11v11"/></symbol>
+ <symbol id="network" viewBox="0 0 48 48"><circle cx="24" cy="24" r="8"/><circle cx="8" cy="12" r="4"/><circle cx="40" cy="12" r="4"/><circle cx="8" cy="36" r="4"/><circle cx="40" cy="36" r="4"/><path d="m11 15 6 4m14 0 6-4m-6 14 6 4m-20-4-6 4M5 21v6m38-6v6M18 6q6-2 12 0m-12 36q6 2 12 0"/></symbol>
+ <symbol id="velt" viewBox="0 0 40 36"><path d="M0 3h10l7 16-5 11zM28 3h12L24 33H13z"/></symbol>
+ <symbol id="nacre" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="2.5"><ellipse cx="20" cy="20" rx="10" ry="18" transform="rotate(42 20 20)"/><ellipse cx="20" cy="20" rx="10" ry="18" transform="rotate(-42 20 20)"/></g></symbol>
+ <symbol id="son" viewBox="0 0 42 40"><path d="M2 17v6m9-13v20M21 4v32m10-26v20m9-13v6" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+ <div class="wrap bar">
+  <a href="#top" class="wordmark"><img src="mark.svg" width="44" height="38" alt="">Collarbone Swing</a>
+  <nav id="nav" aria-label="Main">
+   <a href="#services">Services</a><a href="#markets">Markets</a><a href="#cases">Case studies</a>
+   <div class="about">
+    <button id="about-button" aria-expanded="false" aria-controls="submenu">About us <svg class="icon"><use href="#chevron"/></svg></button>
+    <div id="submenu" hidden><a href="#process">Our process</a><a href="#team">Our team</a><a href="#contact">Contact</a></div>
+   </div>
+  </nav>
+  <a class="btn nav-cta" href="#contact">Book a call <svg class="icon up"><use href="#arrow"/></svg></a>
+  <button id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+ </div>
+</header>
+<main id="main">
+ <section class="hero" aria-labelledby="main-title">
+  <div class="wrap intro">
+   <div class="copy">
+    <p class="label">Interplanetary marketing</p>
+    <h1 id="main-title">Global Growth<br>Beyond Borders<span>.</span></h1>
+    <p class="lead">We help consumer brands from Earth enter new planetary markets and grow local demand.</p>
+    <div class="actions">
+     <a class="btn primary" href="#markets">Explore markets <svg class="icon down"><use href="#arrow"/></svg></a>
+     <a class="secondary" href="#cases">View case studies <svg class="icon up"><use href="#arrow"/></svg></a>
+    </div>
+   </div>
+   <div id="space" aria-label="Interactive market map" role="group">
+    <canvas id="stars" aria-hidden="true"></canvas>
+    <canvas id="globe" width="860" height="860" tabindex="0" role="img" aria-label="Earth. Drag or use arrow keys to rotate."></canvas>
+    <svg class="routes" viewBox="0 0 760 640" fill="none" aria-hidden="true">
+     <defs>
+      <radialGradient id="halo"><stop stop-color="#fff"/><stop offset=".15" stop-color="#74fbff"/><stop offset=".36" stop-color="#08eaff" stop-opacity=".5"/><stop offset="1" stop-color="#00beff" stop-opacity="0"/></radialGradient>
+      <linearGradient id="trail"><stop stop-color="#38cbff" stop-opacity="0"/><stop offset=".28" stop-color="#53e3ff"/><stop offset=".66" stop-color="#b1ffff"/><stop offset="1" stop-color="#51dfff" stop-opacity=".08"/></linearGradient>
+      <g id="beacon"><circle r="21" fill="url(#halo)"/><circle r="4" fill="white"/><circle r="8" stroke="#5efcff" stroke-opacity=".65"/></g>
+     </defs>
+     <g stroke="url(#trail)">
+      <path d="M-8 474C75 587 652 341 789 70" opacity=".55"/>
+      <path d="M84 515C214 587 702 300 810 122" opacity=".65" stroke-dasharray="2 5"/>
+      <path d="M83 61C60 205 582 558 793 498" opacity=".45"/>
+      <path d="M135 108Q271 61 390 214M227 540Q427 511 436 377" stroke-width="1.4"/><path class="europa-path" d="M676 220Q617 77 509 273" stroke-width="1.4"/>
+      <path d="M278 322Q329 184 509 273M278 322Q373 283 436 377M390 214Q528 195 561 350" opacity=".9" stroke-dasharray="3 4"/>
+     </g>
+     <use href="#beacon" x="390" y="214"/><use href="#beacon" x="509" y="273"/><use href="#beacon" x="436" y="377"/>
+     <use href="#beacon" x="278" y="322"/><circle cx="561" cy="350" r="3" fill="#bcffff"/>
+    </svg>
+    <button class="destination mars" data-market="Mars"><span class="orb"></span><span class="pin">Mars</span></button>
+    <button class="destination europa" data-market="Europa"><span class="orb"></span><span class="pin">Europa</span></button>
+    <button class="destination titan" data-market="Titan"><span class="orb"></span><span class="pin">Titan</span></button>
+    <div class="controls">
+     <svg class="icon" viewBox="0 0 24 24"><path d="M8 7C4 8 1 10 1 12s5 5 11 5 11-2 11-5-3-4-7-5M12 14l-3 3 3 3"/></svg>
+     Drag to rotate
+     <button id="pause" aria-label="Pause rotation"><svg class="icon" viewBox="0 0 24 24"><path d="M9 7v10m6-10v10"/></svg></button>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section class="stats" aria-label="Company figures">
+  <div class="wrap">
+   <div><svg class="icon"><use href="#planet"/></svg><div><strong>6</strong>Planetary markets</div></div>
+   <div><svg class="icon"><use href="#boxes"/></svg><div><strong>40<span>+</span></strong>Earth brands served</div></div>
+   <div><svg class="icon"><use href="#growth"/></svg><div><strong>3.8<span>×</span></strong>Avg. conversion lift</div></div>
+   <div><svg class="icon"><use href="#network"/></svg><div><strong>120<span>+</span></strong>Local partners</div></div>
+  </div>
+ </section>
+ <section class="clients wrap" aria-label="Clients">
+  <p>Trusted by consumer brands across Earth</p>
+  <div class="brands">
+   <div class="velt"><svg><use href="#velt"/></svg>VELTRO</div>
+   <div class="nacre"><svg><use href="#nacre"/></svg>Nacre Lab</div>
+   <div class="son"><svg><use href="#son"/></svg>sonveil</div>
+   <div class="arvo"><svg viewBox="0 0 40 36"><path d="M0 34 17 2h8L8 34zm13 0 14-26 4 8-10 18zm13 0 7-13 7 13z"/></svg>ARVION</div>
+   <div class="loam"><svg viewBox="0 0 40 36"><path d="M18 33Q-2 32 2 7q20 3 16 26m4-4Q15 4 38 0q3 22-16 29"/></svg>loamwell</div>
+   <div class="ovo">O<span>V</span>ERIX</div>
+  </div>
+ </section>
+
+ <section class="block wrap" id="services">
+  <p class="label">Our services</p>
+  <h2>From market entry to sustained growth.</h2>
+  <div class="services">
+   <article><svg class="icon" viewBox="0 0 48 48"><circle cx="24" cy="24" r="19"/><path d="m14 34 6-14 14-6-6 14zM20 20l8 8"/></svg><h3>Market Entry</h3><p>Assess category demand, import requirements, and channel costs before committing inventory.</p></article>
+   <article><svg class="icon"><use href="#growth"/></svg><h3>Growth Marketing</h3><p>Allocate media spend across local channels and optimize for repeat orders by settlement.</p></article>
+   <article><svg class="icon" viewBox="0 0 48 48"><path d="M6 20h11l23-12v32L17 28H6zM17 20v8m-7 0 5 12h6l-5-12M44 20v8"/></svg><h3>Brand Demand</h3><p>Adapt product benefits, sensory cues, and packaging to the way local buyers evaluate a brand.</p></article>
+   <article><svg class="icon"><use href="#network"/></svg><h3>Local Partners</h3><p>Work with in-market distributors, retail operators, and certified tentacle-language interpreters.</p></article>
+  </div>
+ </section>
+
+ <section class="block wrap" id="markets">
+  <p class="label">Market intelligence</p><h2>Planetary market guide</h2>
+  <table>
+   <thead><tr><th>Market</th><th>Consumer insight</th><th>Preferred channel</th><th>Entry difficulty</th><th aria-label="Details"></th></tr></thead>
+   <tbody id="market-list"></tbody>
+  </table>
+ </section>
+ <section class="block wrap" id="cases">
+  <p class="label">Case studies</p><h2>Growth across markets</h2>
+  <div class="cases">
+   <article>
+    <div class="visual"><img src="veltro.svg" alt="Veltro beverage in a metallic can"><span>Mars</span></div>
+    <div class="result">
+     <div class="velt"><svg><use href="#velt"/></svg>VELTRO</div>
+     <div class="metric"><strong>+284%</strong><svg class="chart" aria-hidden="true" data-values="6 9 7 12 11 21 18 28 27 39 41 54"></svg></div>
+     <h3>Unit sales in 90 days</h3><p>A rust-flavored formula brought Veltro in line with local mineral preferences in Martian underground malls.</p>
+    </div>
+   </article>
+   <article>
+    <div class="visual"><img src="nacre.svg" alt="Nacre Lab skincare packaging"><span>Europa</span></div>
+    <div class="result">
+     <div class="nacre"><svg><use href="#nacre"/></svg>Nacre Lab</div>
+     <div class="metric"><strong>3.6×</strong><svg class="chart" aria-hidden="true" data-values="4 6 12 10 19 26 31 28 37 36 50 54"></svg></div>
+     <h3>Product page conversion</h3><p>Leading with radiation protection instead of sun care made the benefit clear to buyers beneath Europa’s ice.</p>
+    </div>
+   </article>
+   <article>
+    <div class="visual"><img src="sonveil.svg" alt="Sonveil over-ear headphones"><span>Titan</span></div>
+    <div class="result">
+     <div class="son"><svg><use href="#son"/></svg>sonveil</div>
+     <div class="metric"><strong>+412%</strong><svg class="chart" aria-hidden="true" data-values="4 5 10 9 12 16 14 25 34 32 47 54"></svg></div>
+     <h3>Headphone revenue</h3><p>Audio demonstrations on Titan’s transit network let commuters hear the product in conditions of low visibility.</p>
+    </div>
+   </article>
+  </div>
+ </section>
+
+ <section class="block wrap" id="process">
+  <p class="label">Our process</p><h2>How we launch a market</h2>
+  <ol class="steps">
+   <li><h3>Research</h3><p>Interview buyers and distributors to map purchase habits and unmet needs.</p></li>
+   <li><h3>Market selection</h3><p>Rank destinations by demand, freight capacity, and landed margin.</p></li>
+   <li><h3>Localization</h3><p>Test the offer, packaging, and message with local consumer panels.</p></li>
+   <li><h3>Launch &amp; growth</h3><p>Open distribution, measure sell-through, and expand the channels that deliver.</p></li>
+  </ol>
+ </section>
+ <section class="block wrap" id="team">
+  <p class="label">Our team</p><h2>Local market leadership</h2>
+  <div class="people">
+   <article><div class="portrait"><svg viewBox="0 0 200 200"><use href="team.svg#one"/></svg></div><h3>Kael Voss</h3><p>Mars Market Lead</p></article>
+   <article><div class="portrait"><svg viewBox="0 0 200 200"><use href="team.svg#two"/></svg></div><h3>Naia Thal</h3><p>Europa Market Lead</p></article>
+   <article><div class="portrait"><svg viewBox="0 0 200 200"><use href="team.svg#three"/></svg></div><h3>Oryn Vael</h3><p>Titan Market Lead</p></article>
+   <article><div class="portrait"><svg viewBox="0 0 200 200"><use href="team.svg#four"/></svg></div><h3>Sen Aro</h3><p>Interplanetary Logistics Director</p></article>
+  </div>
+ </section>
+ <section id="contact">
+  <div class="block wrap contact">
+   <div><p class="label">Contact</p><h2>Book a call</h2><p>Discuss your next market with our growth team in Jinan, Earth.</p><a class="email" href="mailto:purpleblu2323@gmail.com">purpleblu2323@gmail.com</a></div>
+   <form id="contact-form">
+    <label>Full name<input required name="fullName" autocomplete="name" maxlength="80" placeholder="Your name" pattern=".*\S.*"></label>
+    <label>Work email<input required name="email" autocomplete="email" type="email" maxlength="150" placeholder="you@company.com"></label>
+    <label>Company<input required name="company" autocomplete="organization" maxlength="100" placeholder="Brand or company" pattern=".*\S.*"></label>
+    <label>Target market<select required name="market"><option value="">Select a destination</option><option>Undecided</option></select></label>
+    <label>Growth objectives (optional)<textarea name="message" maxlength="500" rows="3" placeholder="Tell us about your plans"></textarea></label>
+    <button class="btn primary">Request a call <svg class="icon up"><use href="#arrow"/></svg></button>
+    <p id="form-status" role="status">Opens your email app to send a request.</p>
+   </form>
+  </div>
+ </section>
+</main>
+<footer class="wrap">
+ <a href="#top" class="wordmark"><img src="mark.svg" width="44" height="38" alt="">Collarbone Swing</a>
+ <div>Headquarters<br><strong>Jinan, China, Earth</strong></div>
+ <div>Service hours · Earth time<br><strong>Mon–Fri, 09:00–18:00 (UTC+8)</strong></div>
+ <a class="back" href="#top" aria-label="Back to top"><svg class="icon"><use href="#arrow"/></svg></a>
+ <img class="signature" src="signature.png" alt="Collarbone Swing × 锁骨荡秋千" width="150">
+ <small>© 2026 Collarbone Swing. All rights reserved.</small>
+</footer>
+<dialog aria-labelledby="market-title">
+ <button id="close" aria-label="Close market profile"><svg class="icon"><use href="#cross"/></svg></button>
+ <p class="label">Market profile</p><h2 id="market-title"></h2><p id="insight"></p><dl></dl>
+ <a class="btn primary" href="#contact">Book a call <svg class="icon up"><use href="#arrow"/></svg></a>
+</dialog>
+</body>
+</html>
