@@ -127,8 +127,8 @@ tbody tr:hover button{color:var(--cyan)}
 .steps h3:before{display:block;content:"";width:9px;height:9px;border-radius:50%;background:var(--cyan);margin:-5px 0 1.4em;box-shadow:0 0 14px #38dfff77}
 .steps p{padding-right:2em}
 .people{text-align:center}
-.portrait{background:radial-gradient(ellipse at 50% 76%,#23516d,#102944 54%,#0a1b32 80%);border:1px solid var(--line);border-radius:50%;overflow:hidden;width:67%;margin:0 auto 1.75em}
-.portrait svg,.portrait img{width:100%;display:block;aspect-ratio:1;object-fit:cover}
+.portrait{background:#0a1b32;border:1px solid var(--line);border-radius:50%;overflow:hidden;width:min(67%,260px);aspect-ratio:1;margin:0 auto 1.75em}
+.portrait img{width:100%;height:100%;display:block;aspect-ratio:1;object-fit:cover}
 .people p{margin-top:.5em}
 .contact{grid-template-columns:2fr 3fr;gap:7%;border:none}
 .contact h2{margin-bottom:.5em}
